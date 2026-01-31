@@ -1,0 +1,209 @@
+
+
+.header{
+    width:624px;
+    height: 150px;
+    margin: 0 auto;
+    display: flex;    
+    flex-wrap: wrap;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.header ul{
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+    cursor: pointer;
+}
+
+.header ul li:hover{
+    text-decoration: underline;
+}
+
+.button1,.button2{
+    width: 100%; 
+    display: flex;
+    background-color: #fef5f5;
+    justify-content: center;
+    margin-bottom: 1.2rem;
+}
+
+.leftbutton1{
+width:30%;
+display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+
+.leftbutton1 button{
+width:25%;
+background-color: black;
+color:azure;
+text-align: center;
+height: 40px;
+}
+
+.rightbutton1{
+width:30%;
+}
+
+.rightbutton1 img{
+    height: 350px;
+}
+
+.tiles{
+    display: flex;
+    justify-content: space-around;
+    margin:0 auto;
+}
+
+.HeadingPara{
+    width:600px;
+    margin:0 auto;
+    margin-bottom: 1.2rem;
+    
+}
+
+.HeadingPara h3{
+    text-align: center;
+}
+
+.leftbutton2{
+    width:30%;
+}
+
+.rightbutton2{
+   width:30%; 
+}
+
+.rightbutton2 button{
+    width:25%;
+background-color: black;
+color:azure;
+text-align: center;
+height: 40px;
+}
+
+.leftbutton2 img{
+    height: 350px;
+}
+
+.reviewPara{
+margin:0 auto;
+width:60%;
+height:50%;
+text-align: center;
+margin-bottom: 1.2rem;
+    
+
+}
+
+.paraReview{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+
+.paraReview h3{
+    text-align:start;
+    width: 300px;
+}
+
+.paraReview p{    
+    text-align: start;
+}
+
+.reviewCard{
+    height: 200px;
+    width: 360px;
+    margin-bottom: 0.5rem;
+}
+
+.button3{
+    width: 70%;
+    height: 350px;
+    display: flex;
+    margin:0 auto;
+    margin-bottom: 1.2rem;
+}
+
+.leftbutton3{
+     width: 50%;
+    height: 350px;
+}
+
+.rightbutton3{
+  width: 50%;
+    height: 350px;  
+}
+
+.rightbutton3 img{    
+    height: 350px;  
+}
+
+.leftbutton3 button{
+      width:25%;
+background-color: black;
+color:azure;
+text-align: center;
+height: 40px;
+}
+
+.imagepara{
+    display: flex;
+    width:100%;
+    margin:0 auto;
+    margin-bottom: 1.2rem;
+background-color: #fef5f5;
+
+}
+
+.leftimagepara{
+    width: 50%; 
+        display: flex;
+    justify-content: flex-end; 
+}
+
+.leftimagepara img{
+    height: 350px;     
+}
+
+.rightimagepara{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    width:40%;
+    margin-left: 10px;
+}
+
+.carousel{
+margin: 0 auto;
+display: flex;
+justify-content: space-between;
+width:70%;
+margin-bottom: 1.2rem;
+}
+
+.carousel img{
+    display: flex;
+     height: 200px;
+}
+
+.footer{
+    display: flex;
+    flex-direction: column;    
+    text-align: center;
+}
+
+.socialIcon{
+    display: flex;    
+    margin:0 auto;
+    width: 5%;
+    justify-content: space-between;
+}
+
+
+.socialIcon img{
+height: 10px;
+}

@@ -1,0 +1,45 @@
+.container{
+    width: 800px;
+    height: 1800px;
+    margin:0 auto;
+    border:2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.Header{
+   width: 750px;
+    height: 150px;
+    border:2px solid black; 
+}
+
+.threedot{
+    width: 225px;
+    height: 150px;
+    border:2px solid black; 
+}
+
+.middle{
+    width: 750px;
+    height: 150px;
+    border:2px solid black; 
+}
+
+.parallel{
+     width: 350px;
+    height: 550px;
+    border:2px solid black; 
+}
+
+.cube{
+     width: 350px;
+    height: 200px;
+    border:2px solid black;  
+}
+
+.footer{
+    width: 750px;
+    height: 150px;
+    border:2px solid black; 
+}
